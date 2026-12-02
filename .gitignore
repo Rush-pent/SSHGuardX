@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# Private log files
+*.log
+*.log.*
+
+# Environment variables
+.env
+.env.*
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Testing cache
+.pytest_cache/
+.coverage
